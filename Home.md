@@ -1,1 +1,2 @@
-Welcome to the 96blocker wiki!
+[[よくある質問]]  
+[[プライバシーポリシー]]
