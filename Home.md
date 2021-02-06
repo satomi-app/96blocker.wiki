@@ -1,1 +1,1 @@
-Welcome to the 96blocker wiki!
+96blockerのヘルプへようこそ
