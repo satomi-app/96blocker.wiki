@@ -9,5 +9,4 @@
 
 ## 困ったときは
 質問や要望があれば気軽にご連絡ください。  
-メール：satomi.app@gmail.com  
-Twitter：[@96blocker](https://twitter.com/96blocker)
+メール：satomi.app@gmail.com
