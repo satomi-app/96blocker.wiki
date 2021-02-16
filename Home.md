@@ -1,5 +1,5 @@
 ## このアプリについて
-[96blocker](https://apps.apple.com/jp/app/96blocker/id1552350317)は指定したサイトへのアクセスをブロックできるアプリです。  
+[96blocker](https://apps.apple.com/jp/app/96blocker/id1552350317)は見たくないサイトをブロックできるアプリです。  
 
 ## ページ一覧
 * [[基本操作]]  
